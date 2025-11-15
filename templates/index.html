@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Summary Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <h1>Document Summary</h1>
+
+    <form id="summaryForm" action="/upload" method="POST" enctype="multipart/form-data">
+
+        <div class="file-drop-area" id="uploadArea">
+            <button type="button">Upload PDF or IMAGE</button>
+        </div>
+
+        <input type="file" id="customFileInput" name="file" required>
+        <p id="selectedFile"></p>
+
+        <div class="summary-options">
+            <label>Summary Length:</label>
+            <select name="length">
+                <option value="short">Short</option>
+                <option value="medium" selected>Medium</option>
+                <option value="long">Long</option>
+            </select>
+        </div>
+
+        <div class="submit-area">
+            <button type="submit">Summarize</button>
+        </div>
+    </form>
+</div>
+
+<script src="/static/main.js"></script>
+</body>
+</html>

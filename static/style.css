@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(115, 190, 190);
+    margin: 0;
+    padding: 0;
+}
+
+.main-container, .result-container {
+    width: 90%;
+    max-width: 900px;
+    color: #004db3;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,1);
+}
+
+.extracted-text, .summary-text {
+    margin: 20px 40px;
+    border-radius: 15px;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,1);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.submit-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submit-area button {
+    background-color: #004db3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #6ea1e4;
+    cursor: pointer;
+}
+
+.file-drop-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.file-drop-area button {
+    padding: 20px;
+    background-color: #004db3;
+    color: white;
+}
+
+#customFileInput {
+    display: none;
+}
+
+.file-drop-area.drag-hover {
+    background-color: #eef6ff;
+    border-color: #004db3;
+}
+
+#selectedFile {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.summary-options {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+label {
+    margin-right: 20px;
+}
+
+.text-content {
+    background: #eee;
+    padding: 15px;
+    white-space: pre-wrap;
+    border-radius: 5px;
+}
+
+.back-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 20px;
+}
+
+.back-link button {
+    background-color: #004db3;
+    color: white;
+    padding: 10px;
+}
+
+.back-link:hover {
+    color: #6e9fe0;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    .main-container, .result-container {
+        padding: 20px;
+    }
+    .file-drop-area {
+        padding: 30px;
+    }
+    input, select, button {
+        font-size: 14px;
+    }
+}
